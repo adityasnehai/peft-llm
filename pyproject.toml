@@ -1,0 +1,15 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "peft-style-transfer-lab"
+version = "0.1.0"
+description = "Compact PEFT style-transfer lab for LoRA and QLoRA experiments."
+requires-python = ">=3.10"
+
+[project.scripts]
+style-transfer-demo = "llm_demo.cli:main"
+
+[tool.setuptools]
+packages = ["llm_demo"]

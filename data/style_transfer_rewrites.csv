@@ -1,0 +1,28 @@
+split,style_label,source_text,target_text
+train,informal_to_professional,hey can you send me the updated slides asap,Could you please send me the updated slides as soon as possible?
+train,informal_to_professional,this report is kinda messy and needs fixing,This report needs revision.
+train,informal_to_professional,i think we should maybe meet tomorrow if that works,I think we should meet tomorrow if that works for you.
+train,informal_to_professional,sorry i was late the traffic was bad,Apologies for my delay; the traffic was heavy.
+train,informal_to_professional,can u share the budget numbers with the team,Could you share the budget numbers with the team?
+train,informal_to_professional,we need to fix this bug right now its breaking everything,We need to fix this bug immediately because it is breaking the workflow.
+train,informal_to_professional,that idea is pretty solid tbh,That idea is quite solid.
+train,informal_to_professional,the api response looks weird and maybe the schema is off,The API response appears unusual, and the schema may be incorrect.
+train,informal_to_professional,i dont have bandwidth for this today,I do not have the bandwidth to address this today.
+train,informal_to_professional,lets keep the meeting short and focused,Let us keep the meeting concise and focused.
+train,informal_to_professional,the docs are kinda hard to follow,The documentation is difficult to follow.
+train,informal_to_professional,we should probably wait until qa gives the go ahead,We should wait until QA gives approval.
+train,informal_to_professional,can you ping me when the build is done,Please notify me when the build is complete.
+train,informal_to_professional,this change might break prod if we are not careful,This change may affect production if we are not careful.
+train,informal_to_professional,i'm not sure this is the best approach,I am not certain this is the best approach.
+train,informal_to_professional,we gotta clean up the email draft before sending it,We need to clean up the email draft before sending it.
+train,informal_to_professional,the customer sounded upset on the call,The customer sounded dissatisfied during the call.
+train,informal_to_professional,please dont forget the notes from yesterday,Please do not forget the notes from yesterday.
+train,informal_to_professional,the workaround is messy but it gets the job done,The workaround is not ideal, but it resolves the issue.
+train,informal_to_professional,that timeline seems a bit too aggressive,That timeline seems overly ambitious.
+val,informal_to_professional,yo can we move the deadline back a day,Could we move the deadline back by one day?
+val,informal_to_professional,i feel like this draft needs one more pass,I think this draft needs one more review.
+val,informal_to_professional,the service keeps crashing after login,The service keeps crashing after login.
+val,informal_to_professional,can you send the invoice whenever you get a sec,Could you send the invoice when you have a moment?
+test,informal_to_professional,this update is good but the wording sounds casual,This update is good, but the wording sounds informal.
+test,informal_to_professional,pls confirm if the room is booked for friday,Please confirm whether the room is booked for Friday.
+test,informal_to_professional,we need a cleaner summary for leadership,We need a more polished summary for leadership.
